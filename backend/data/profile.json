@@ -1,0 +1,18 @@
+{
+  "default_batch_size": 100,
+  "default_city_radius_km": 8,
+  "default_daily_cap": 400,
+  "followups_enabled": false,
+  "followup_subject": "Following up \u2014 {{business_name}}",
+  "followup_body": "Hi {{business_name}} team,\n\nJust following up on my note below in case it got buried \u2014 still happy to help if useful.\n\nBest,\n{{sender_name}}\n\n{{portfolio_link}}",
+  "job_feed_enabled": false,
+  "job_keywords": [
+    "react",
+    "react native",
+    "java",
+    "python",
+    "fastapi"
+  ],
+  "job_application_subject": "Application: {{job_title}}",
+  "job_application_body": "Hi {{company_name}} team,\n\nI saw your listing for {{job_title}} and wanted to reach out \u2014 I think I'd be a good fit.\n\nA bit of my work: {{portfolio_link}}\nHappy to send my resume or more detail on request.\n\nWould love to chat if it's a fit.\n\nBest,\n{{sender_name}}"
+}

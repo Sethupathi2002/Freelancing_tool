@@ -1,0 +1,15 @@
+services:
+  postgres:
+    image: postgres:16
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: freelance
+      POSTGRES_PASSWORD: freelance
+      POSTGRES_DB: freelance
+    ports:
+      - "5432:5432"
+    volumes:
+      - freelance_postgres_data:/var/lib/postgresql/data
+
+volumes:
+  freelance_postgres_data:
